@@ -1,10 +1,8 @@
-name: lohith
-on:
-  push:
+name: hello
+on: push
 jobs:
-  hello:
+  greet:
     runs-on: ubuntu-latest
     steps:
-      - name: prints greeting
-        run: echo "greeting"
-
+      - name: Say hello
+        run: echo "Hello from GitHub Actions"
