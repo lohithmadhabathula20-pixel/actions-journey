@@ -1,0 +1,10 @@
+name: lohith
+on:
+  push:
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: prints greeting
+        run: echo "greeting"
+
